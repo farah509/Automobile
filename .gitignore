@@ -1,1 +1,34 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
 
+# Jupyter Notebook checkpoints & settings
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Environnements virtuels
+venv/
+env/
+ENV/
+.venv/
+conda/
+
+# Fichiers sensibles & variables d'environnement
+.env
+.env.*
+*.key
+*.pem
+
+# Fichiers système & éditeurs (VS Code, macOS, Windows)
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Données volumineuses ou modèles générés (à adapter selon ton projet)
+*.csv
+*.xlsx
+*.pkl
+*.joblib
+*.h5
