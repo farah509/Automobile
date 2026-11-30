@@ -1,4 +1,4 @@
-#  Analyse Exploratoire et Modélisation des Prix de Véhicules d'Occasion (CarDekho)
+#  🚗 Analyse Exploratoire et Modélisation des Prix de Véhicules d'Occasion (CarDekho)
 ## 1. Contexte et Problématique
 
 Le marché de l'automobile d'occasion présente une forte asymétrie d'information. L'objectif de cette étude est d'analyser les déterminants principaux du prix de revente (`selling_price`) à partir d'un jeu de données issu de la plateforme **CarDekho** (4 340 véhicules), afin de répondre aux questions suivantes :
